@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Himachal Placement Service</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0b0b0b;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 30px 20px;
+    background: linear-gradient(90deg, #000, #1a1a1a);
+    border-bottom: 2px solid gold;
+}
+
+header img {
+    width: 90px;
+}
+
+h1 {
+    color: gold;
+    margin: 10px 0;
+}
+
+.tagline {
+    color: #ccc;
+    font-size: 14px;
+}
+
+.container {
+    padding: 20px;
+}
+
+.section {
+    margin: 40px 0;
+}
+
+.section h2 {
+    color: gold;
+    margin-bottom: 10px;
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255,215,0,0.15);
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    margin: 10px 5px 0 0;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.whatsapp {
+    background: #25D366;
+    color: white;
+}
+
+.call {
+    background: gold;
+    color: black;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #333;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #aaa;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" alt="Logo">
+    <h1>Himachal Placement Service</h1>
+    <div class="tagline">Proprietor: Kartik Chauhan</div>
+    <div class="tagline">Trusted Manpower & Placement Partner</div>
+</header>
+
+<div class="container">
+
+<div class="section">
+    <h2>About Us</h2>
+    <div class="card">
+        Himachal Placement Service provides reliable manpower solutions for industries.  
+        We specialize in fast hiring of skilled and unskilled workers with a focus on quality and trust.
+    </div>
+</div>
+
+<div class="section">
+    <h2>Our Services</h2>
+    <div class="card">
+        ✔ Industrial Hiring <br>
+        ✔ Skilled & Unskilled Workers <br>
+        ✔ Bulk Hiring <br>
+        ✔ Replacement Guarantee <br>
+        ✔ Quick Deployment
+    </div>
+</div>
+
+<div class="section">
+    <h2>Why Choose Us</h2>
+    <div class="card">
+        ✔ Verified Candidates <br>
+        ✔ Fast Response Time <br>
+        ✔ Professional Process <br>
+        ✔ Trusted by Local Industries
+    </div>
+</div>
+
+<div class="section">
+    <h2>Contact Us</h2>
+    <div class="card">
+        📞 Mobile: 9310645213 <br>
+        📧 Email: kartikchauhan3995@gmail.com <br>
+        📍 Location: Una Industrial Area, Himachal Pradesh <br>
+
+        <a class="btn whatsapp" href="https://wa.me/919310645213">Chat on WhatsApp</a>
+        <a class="btn call" href="tel:9310645213">Call Now</a>
+    </div>
+</div>
+
+</div>
+
+<div class="footer">
+    © 2026 Himachal Placement Service | Designed for Professional Hiring Solutions
+</div>
+
+</body>
+</html>
